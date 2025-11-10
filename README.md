@@ -1,0 +1,1 @@
+# Exercise3-objects-and-scopes.js
